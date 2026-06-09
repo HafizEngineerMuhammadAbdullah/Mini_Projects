@@ -1,0 +1,47 @@
+/* div {
+        height: 100px;
+        width: 100px;
+        margin: auto;
+        background-color: blue;
+        border: 3px solid pink;
+        border-radius: 50%;
+        text-align: center;
+ }
+    
+    p {
+        background-color: aqua;
+        min-height: 180px;
+        min-width: 100px;
+        border-style: dotted dashed solid inset;
+    }
+    
+    h1 {
+        text-decoration-line: underline;
+        text-decoration-style: wavy;
+        text-decoration-color: red;
+        white-space: nowrap;
+    } */
+div {
+  height: 100px;
+  width: 100px;
+  border: 1px solid black;
+  margin: 5px;
+  text-align: center;
+  background-color: dodgerblue;
+}
+
+.content {
+  color: red;
+}
+
+.newClass {
+  background-color: yellow;
+}
+.dark {
+  background-color: black;
+  color: white;
+}
+.light {
+  background-color: white;
+  color: black;
+}

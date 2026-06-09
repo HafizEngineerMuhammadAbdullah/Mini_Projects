@@ -1,0 +1,45 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: bisque;
+    border: 2px solid blue;
+    display: inline-block;
+}
+span{
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+    margin-left: 50px;
+    padding: 50px;
+    display: inline-block;
+    background-color: aqua;
+}
+
+
+#box1{
+    position: relative;
+    left: 20px;
+    z-index: 100;
+}
+
+#box2{
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
+
+#box3{
+    /* position: absolute; */
+    position: sticky;
+    /* top : 500px; */
+    top: 0px;
+    left: 50px;
+}
+
+#box4{
+    position: fixed;
+    /* bottom: 20px;
+    right: 10px; */
+    top: 0px;
+    z-index: -1;
+}

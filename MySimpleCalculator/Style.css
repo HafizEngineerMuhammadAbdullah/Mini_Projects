@@ -1,0 +1,40 @@
+/* Reset Default Space */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* For body */
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* For calculator */
+div.calculator{
+    height: 80%;
+    width: 40%;
+    background-color: blue;
+}
+
+/* For input */
+input{
+   height:15%;
+   width: 100%;
+   border: none;
+   /* outline: none; */
+}
+
+/* for button */
+button{
+    width: 24%;
+    height: 24%;
+    background-color: aqua;
+    border-radius: 50%;
+}

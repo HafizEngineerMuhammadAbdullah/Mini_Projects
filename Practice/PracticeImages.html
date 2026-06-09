@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Images</title>
+    <style>
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <img src="./tiger.jpg" alt="Tiger-Picture" id="image">
+    <button onclick="makeInvisible();" id="hide-img">Hide Image</button>
+    <button onclick="makeVisible();" id="show-img">Show Image</button>
+    <button onclick="changeImg();">Change Image</button>
+    <script>
+        var getImg = document.getElementById("image");
+        var hideImg = document.getElementById("hide-img");
+        var showImg = document.getElementById("show-img");
+
+        (function () {
+            // Hide the 'Show Image' button immediately on page load
+            showImg.className = "hidden";;
+        }());
+
+        const makeInvisible = function () {
+            getImg.className = "hidden";
+            // getImg.setAttribute("class","hidden");
+            hideImg.className = "hidden";
+            showImg.className = "";
+        }
+
+
+        const makeVisible = function () {
+            getImg.className = "";
+            hideImg.className = "";
+            showImg.className = "hidden";
+        }
+
+        function changeImg() {
+            // Check what the current source is
+            if (getImg.src.match("tiger.jpg")) {
+                getImg.src = "./forest.webp";
+            } else {
+                getImg.src = "./tiger.jpg";
+            }
+        }
+    </script>
+</body>
+
+</html>

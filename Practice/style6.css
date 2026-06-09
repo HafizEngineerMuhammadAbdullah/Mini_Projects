@@ -1,0 +1,23 @@
+.para {
+  font-size: 100px;
+  font-weight: bolder;
+}
+
+.p{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    border-radius: 100px;
+    background-color: aquamarine;
+    text-align: center;
+    line-height: 90px;
+}
+
+.dark{
+  background-color: black;
+  color : white;
+} 
+.light{
+  background-color: white;
+  color : black;
+}

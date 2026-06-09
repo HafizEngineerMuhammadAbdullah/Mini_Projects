@@ -1,0 +1,22 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    border: 2px solid black;
+    transition-property: all;
+    transition-duration: 1ms;
+    /* transition-timing-function: steps(5); */
+    transition-timing-function: ease-in;
+    transition-delay: 1s;
+}
+
+div:hover {
+    background-color: green;
+    color : white;
+    cursor: pointer;
+    font-size: 40px;
+}
+
+div:active{
+    background-color: brown;
+}

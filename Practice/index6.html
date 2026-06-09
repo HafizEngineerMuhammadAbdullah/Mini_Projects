@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice DOM Manipulation</title>
+    <link rel="stylesheet" href="./style6.css">
+</head>
+
+<body>
+    <p class="para">abdullah</p>
+    <button id="btn1">Change mode</button>
+    <br />
+    <button class="btn2">Change mode!</button>
+    <script>
+        let btn = document.createElement("button");
+        btn.innerText = "Click me!";
+        btn.style.backgroundColor = "red";
+        btn.style.color = "white";
+        document.querySelector("body").prepend(btn);
+        let para = document.querySelector("p");
+        // para.className += " p";
+        para.setAttribute("class", "para p");
+        let btn1 = document.querySelector("#btn1");
+        let btn2 = document.querySelector(".btn2");
+        let body = document.querySelector("body");
+        let mode = "light";
+        // btn1.addEventListener("click", () => {
+        //     if (mode == "light") {
+        //         body.style.backgroundColor = "black";
+        //         mode = "dark";
+        //     } else {
+        //         body.style.backgroundColor = "white";
+        //         mode = "light";
+        //     }
+        // });
+
+        // mode = "light";
+        btn2.addEventListener("click", () => {
+            if (mode == "light") {
+                mode = "dark";
+                body.classList.add("black");
+                body.classList.remove("light");
+            } else {
+                mode = "light";
+                body.classList.add("light");
+                body.classList.remove("black");
+            }
+        });
+    </script>
+</body>
+
+</html>

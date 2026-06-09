@@ -1,0 +1,40 @@
+/* Reset Default Space */
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+ul {
+  display: flex;
+  /* flex-direction: column; */
+  /* width: 100%; */
+  justify-content: space-evenly;
+  background-color: pink;
+  /* align-items: center; */
+}
+li {
+  list-style-type: none;
+  /* background-color: white; */
+}
+a {
+  text-decoration: none;
+  color: red;
+}
+
+div.inner-box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    align-self: flex-end;
+}
+
+div#outer-box{
+    height: 200px;
+    width: 200px;
+    border: 2px dotted aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+}
+

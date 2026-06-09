@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyStopWatch</title>
+</head>
+<style>
+    body {
+        /* Centers everything on the screen */
+        display: flex;
+        flex-direction: column;
+        /* Stack vertically */
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: sans-serif;
+    }
+
+    #para {
+        font-size: 3rem;
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 10px 20px;
+        cursor: pointer;
+        width: auto;
+        /* Fixes the width issue */
+        background-color: #4CAF50;
+        /* Green for Start */
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+    }
+</style>
+
+<body>
+    <h1 id="para"></h1>
+    <button onclick="countDown()">CountDown Start!</button>
+
+    <script>
+        let min = 5;
+        let sec = 0;
+        let isRunning = false;
+        let para = document.getElementById("para");
+        let interval;
+        let btn = document.querySelector("button");
+        function show() {
+            min = 5;
+            sec = 0;
+            updateDisplay();
+        }
+        function updateDisplay() {
+            para.innerHTML = (min < 10 ? "0" + min : min) + " : " + (sec < 10 ? "0" + sec : sec);
+            // para.innerHTML = `${min.toString().padStart(2, '0')}:${sec.toString().padStart(2, '0')}`;
+        }
+        show();
+        function startTimer() {
+            if (sec === 0) {
+                if (min === 0) {
+                    clearInterval(interval);
+                    isRunning = false;
+                    btn.innerText = "CountDown Start!";
+                    btn.style.backgroundColor = "#4CAF50";
+                    // alert("Time's up!");
+                    return;
+                } else {
+                    sec = 59;
+                    min--;
+                }
+            } else {
+                sec--;
+            }
+            updateDisplay();
+
+        }
+        function countDown() {
+            if (isRunning) return;
+            isRunning = true;
+            show();
+            interval = setInterval(startTimer, 100);
+            // Statements after setInterval to update UI immediately
+            document.querySelector("button").innerText = "Running...";
+            document.querySelector("button").style.backgroundColor = "grey";
+        }
+
+
+    </script>
+</body>
+
+</html>

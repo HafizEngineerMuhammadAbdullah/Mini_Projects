@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyFirstGame</title>
+</head>
+
+<body>
+    <script>
+        //Prompt the user to input the player names:
+        let playerOne = prompt("My Dear,Enter the first Player Name:...");
+        let playerTwo = prompt("My Dear,Enter the second Player Name:...");
+        ///display the message  & ask from the user that which player want to play first.
+        alert(`Which player want to play first:...\n1. PlayerOne ${playerOne}\n2. PlayerTwo ${playerTwo}`);
+        // Randomly decide the winner
+        let selectPlayer = Number(prompt("Enter 1 or 2"));
+        let checkToWin = Math.floor(Math.random() * 2);
+        alert(checkToWin);
+        //check which player wins a game
+        if (selectPlayer === 1 && checkToWin === 1 || selectPlayer === 2 && checkToWin === 0) {
+            alert(`Wow, Congratulation! PlayerOne ${playerOne} wins the game`);
+        } else if (selectPlayer === 2 && checkToWin === 1 || selectPlayer == 1 && checkToWin === 0) {
+            alert(`Wow, Congratulation!PlayerTwo ${playerTwo} wins the game`);
+        } else {
+            alert("Invalid input. Please reload and enter 1 or 2.");
+        }
+    </script>
+</body>
+
+</html>

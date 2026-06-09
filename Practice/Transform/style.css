@@ -1,0 +1,50 @@
+div {
+  height: 100px;
+  width: 100px;
+  background-color: aquamarine;
+  border: 2px solid black;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  /* transition-property: all;
+    transition-duration: 1ms;
+    /* transition-timing-function: steps(5); */
+  /*transition-timing-function: ease-in;
+    transition-delay: 1s; */
+  /* transition: all 1ms steps(10) 0.2s; */
+  /* transform: rotate(1deg); */
+  /* rotate: x 90deg; */
+  /* rotate: y 90deg; */
+  /* rotate: z 90deg;  */
+  /* rotate: x 180deg;  */
+  /* transform: scale(1);
+  transform: scale(2);
+  transform: scale(1,2);
+  transform: scale(2,1);
+  transform: scaleX(2);
+  transform: scaleY(2); */
+  transition: all 2s ease-in;
+
+}
+
+div:hover {
+  background-color: green;
+  color: white;
+  cursor: pointer;
+  font-size: 40px;
+  /* transform: scale(2); */
+  /* transform: rotate(90deg); */
+  /* transform: rotate(180deg); */
+  /* transform: rotate(360deg); */
+  /* transform: translateY(200px);move downward */
+  /* transform: translateY(-400px);move upward  */
+  /* transform: translate(120px,100px); */
+  transform: skew(90deg);
+  transform: skew(180deg);
+  transform: skew(45deg);
+  transform: skew(360deg);
+}
+
+div:active {
+  background-color: brown;
+}
